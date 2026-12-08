@@ -24,12 +24,6 @@
 [![website](./img/instagram-dark.svg)](https://www.instagram.com/me_shee_me/?hl=en#gh-dark-mode-only)
 <br />
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0429.gif" width="400px">
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tahsina-azam&layout=compact&theme=dracula)](https://github.com/tahsina-azam/github-readme-stats)
-<br />
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0429.gif" width="400px">
-
 <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tahsina-azam&theme=dracula&hide_border=True" alt="tahsina-azam" />
 
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="800" height=""></img>
