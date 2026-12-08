@@ -3,12 +3,11 @@
 ## I'm a Full-Stack Software Engineer and a Tech Enthusiast!!
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="800" height=""></img>
 
-- 🌱 I’m currently learning Machine Learning and AR Development with Unity
-- 👯 I’m looking to collaborate on open source projects
+- 🌱 Full-Stack developer experienced in Next.js and React
 - 🤔 I’m looking to collaborate with other Next.js/React/Unity developers
-- 💬 Ask me about MERN stack and JavaFX
+- 💬 Ask me about Next.js, MERN stack and AR development
 - 😄 Pronouns: She/Her
-- ⚡ Fun fact: I like singing, painting, watching Anime, cooking and learning new tech related stuffs. 🥺
+- ⚡ Fun fact: I like singing, painting, watching Anime and learning new tech related stuffs. 🥺
 
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="800" height=""></img>
 
