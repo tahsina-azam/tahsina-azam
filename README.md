@@ -3,9 +3,9 @@
 ## I'm a Full-Stack Software Engineer and a Tech Enthusiast!!
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="800" height=""></img>
 
-- 🌱 Full-Stack developer experienced in Next.js and React
-- 🤔 I’m looking to collaborate with other Next.js/React/Unity developers
-- 💬 Ask me about Next.js, MERN stack and AR development
+- 🌱 Full-Stack developer experienced in Next.js and React and AI
+- 🤔 I’m looking to collaborate with other Next.js/React/Unity/AI developers
+- 💬 Ask me about Next.js, MERN stack, AI and AR development
 - 😄 Pronouns: She/Her
 - ⚡ Fun fact: I like singing, painting, watching Anime and learning new tech related stuffs. 🥺
 
